@@ -10,21 +10,9 @@ function getComputerChoice() {
     }
 }
 
-function getPlayerChoice(choice) {
-    if (choice.toLowerCase() == 'r') {
-        return 'rock'
-    } else if (choice.toLowerCase() == 'p') {
-        return 'paper'
-    } else if (choice.toLowerCase() == 's') {
-        return 'scissors'
-    } else {
-        return 'quit'
-    }
-}
 
-function evaluateMoves() {
+function evaluateMoves(playerMove) {
     computerMove = getComputerChoice()
-    playerMove = getPlayerChoice()
     matchesPlayed += 1
 
     if (computerMove == 'rock' & playerMove == 'paper') {
@@ -64,8 +52,16 @@ let playerScore = 0;
 
 const rock = document.querySelector("#rock");
 const paper = document.querySelector("#paper")
-const scissor = document.querySelector("#scissor")
+const scissors = document.querySelector("#scissors")
 
 rock.addEventListener("click", () => {
-    console.log(getPlayerChoice('r'))
+    evaluateMoves('rock')
+})
+
+paper.addEventListener("click", () => {
+    evaluateMoves('paper')
+})
+
+scissors.addEventListener("click", () => {
+    evaluateMoves('scissors')
 })
