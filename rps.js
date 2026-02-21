@@ -10,9 +10,7 @@ function getComputerChoice() {
     }
 }
 
-function getPlayerChoice() {
-    choice = prompt("Choose your move: r, p or s")
-
+function getPlayerChoice(choice) {
     if (choice.toLowerCase() == 'r') {
         return 'rock'
     } else if (choice.toLowerCase() == 'p') {
@@ -63,3 +61,11 @@ function evaluateMoves() {
 let matchesPlayed = 0;
 let computerScore = 0;
 let playerScore = 0;
+
+const rock = document.querySelector("#rock");
+const paper = document.querySelector("#paper")
+const scissor = document.querySelector("#scissor")
+
+rock.addEventListener("click", () => {
+    console.log(getPlayerChoice('r'))
+})
