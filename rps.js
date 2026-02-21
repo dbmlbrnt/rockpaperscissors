@@ -9,3 +9,15 @@ function getComputerChoice() {
         return 'scissors'
     }
 }
+
+function getPlayerChoice() {
+    choice = prompt("Choose your move: r, p or s")
+
+    if (choice.toLowerCase() == 'r') {
+        return 'rock'
+    } else if (choice.toLowerCase() == 'p') {
+        return 'paper'
+    } else {
+        return 'scissors'
+    }
+}
